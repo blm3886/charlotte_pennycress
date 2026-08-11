@@ -1,0 +1,22 @@
+{
+  "Atrichoblast": "#1f77b4",
+  "Columella": "#aec7e8",
+  "Cortex": "#ff7f0e",
+  "Cortex maturation": "#ffbb78",
+  "Cortex/Atrichoblast": "#2ca02c",
+  "Endodermis": "#98df8a",
+  "Lateral Root Cap": "#d62728",
+  "Meristem": "#ff9896",
+  "Pericycle": "#9467bd",
+  "Pericycle/endodermis": "#c5b0d5",
+  "Periderm/endodermis": "#8c564b",
+  "Phellem": "#c49c94",
+  "Phellogen": "#e377c2",
+  "Phloem": "#f7b6d2",
+  "Procambium": "#7f7f7f",
+  "Putative Quiescent Center": "#c7c7c7",
+  "Stem Cell Niche": "#bcbd22",
+  "Trichoblast": "#dbdb8d",
+  "Unknown_1": "#17becf",
+  "Xylem": "#9edae5"
+}
