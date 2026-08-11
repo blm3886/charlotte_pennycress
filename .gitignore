@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------- raw data
+# 273 GB of sequencing reads — never in git
+pennycress_fastq/
+*.fastq
+*.fastq.gz
+
+# ---------------------------------------------------------------- genomes & references
+Tarvense.Ta1014.HPIv02/
+Tarvense.Ta1014.HPIv3/
+Ta1014.a04/
+*.fasta
+*.fasta.gz
+*.gff3
+*.gff3.gz
+*.gtf
+*.tar
+*.tar.gz
+
+# ---------------------------------------------------------------- single-cell objects
+adata_HPIv02/
+adata_HPIv3/
+adata_arabidopsis_nucleus/
+adata_arabidopsis_shahan/
+adata_annotated/
+*.h5ad
+*.h5
+*.mtx
+*.mtx.gz
+
+# ---------------------------------------------------------------- embeddings
+*.pt
+*.npz
+*.npy
+
+# ---------------------------------------------------------------- cellranger outputs
+# keep web_summary.html and metrics_summary.csv (added explicitly), drop the rest
+Ta_s*/SC_RNA_COUNTER_CS/
+Ta_s*/_*
+Ta_s*/outs/filtered_feature_bc_matrix/
+Ta_s*/outs/raw_feature_bc_matrix/
+Ta_s*/outs/*.h5
+Ta_s*/outs/*.cloupe
+Ta_s*/outs/analysis/
+mkref_*/
+counts/
+
+# ---------------------------------------------------------------- saturn runs
+runs/out/
+runs/inputs/
+runs/pretrain_weights/
+runs/logs/
+
+# ---------------------------------------------------------------- misc
+logs/
+*.log
+__pycache__/
+.ipynb_checkpoints/
